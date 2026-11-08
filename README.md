@@ -40,6 +40,17 @@ Enclosure? None (this is designed to be used a bare board, with all the exposed 
 
 Complete schematic & board files are located in /hardware.
 
+# Images
+
+<img width="864" height="558" alt="Screenshot 2026-11-08 at 2 06 09 PM" src="https://github.com/user-attachments/assets/e818c03b-0771-42f8-a905-a332fea63e25" />
+
+
+<img width="914" height="618" alt="Screenshot 2026-11-08 at 2 06 34 PM" src="https://github.com/user-attachments/assets/96d171e0-cb20-489b-992e-976163dd342a" />
+
+
+<img width="752" height="431" alt="Screenshot 2026-11-08 at 2 06 21 PM" src="https://github.com/user-attachments/assets/65364730-8750-43a0-a882-d03a6545505e" />
+
+
 # Pin map
 
 | Signal | GPIO | | Signal | GPIO |
