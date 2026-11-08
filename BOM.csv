@@ -34,6 +34,7 @@ Waveshare 7.5" e-Paper panel (800x480 mono),Main display,~35-45,1
 Waveshare Universal e-Paper Driver HAT,FPC-to-header display adapter,~10,1
 Single-cell LiPo battery (JST-PH connector),Power source - capacity TBD based on enclosure size,~5-8,1
 
-Note: unit costs are approximate JLCPCB/LCSC catalog estimates as of design time and should be
-re-verified at checkout, since component pricing and stock fluctuate. PCB fabrication and assembly
-service fees (setup, extended-part fees, shipping) are separate from per-component costs above.
+Shipping,Shipping to UAE,$46.00,1
+Total,Complete BOM including shipping,$106.76,1
+
+Note: Unit costs are approximate JLCPCB/LCSC catalog estimates and should be re-verified at checkout. The total uses midpoint estimates for the e-Paper panel and LiPo battery. PCB fabrication, assembly and other checkout fees are not included unless covered by the quoted shipping.
