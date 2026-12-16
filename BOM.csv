@@ -27,8 +27,11 @@ SW4,SW_Push,Button_Switch_THT:SW_PUSH_6mm,,Nav button Down,~0.05,1,https://www.l
 SW5,SW_Push,Button_Switch_THT:SW_PUSH_6mm,,Nav button Menu,~0.05,1,https://www.lcsc.com/search?q=6x6mm%20through%20hole%20tactile%20switch
 SW6,SW_Push,Button_Switch_THT:SW_PUSH_6mm,,Nav button Back,~0.05,1,https://www.lcsc.com/search?q=6x6mm%20through%20hole%20tactile%20switch
 SW7,SW_Push,Button_Switch_THT:SW_PUSH_6mm,,Nav button Select,~0.05,1,https://www.lcsc.com/search?q=6x6mm%20through%20hole%20tactile%20switch
-OFF1,Waveshare 7.5-inch e-Paper panel (800x480 mono),,,Main display,~40.00,1,https://www.waveshare.com/7.5inch-e-paper.htm
-OFF2,Waveshare Universal e-Paper Driver HAT,,,FPC-to-header display adapter,~10.00,1,https://www.waveshare.com/product/raspberry-pi/displays/e-paper.htm
+OFF1,"Waveshare 7.5-inch e-Paper HAT, 800x480 (panel plus driver HAT, SKU 13504)",,,Main display and driver board,56.99,1,https://www.waveshare.com/7.5inch-e-paper-hat.htm
+OFF2,Waveshare Universal e-Paper Driver HAT,,,Included in OFF1 (the SKU 13504 kit ships with the driver HAT),0.00,1,https://www.waveshare.com/product/raspberry-pi/displays/e-paper.htm
 OFF3,Single-cell LiPo battery (JST-PH connector),,,Power source capacity TBD,~6.50,1,https://www.lcsc.com/search?q=single%20cell%203.7V%20LiPo%20battery%20JST-PH
-SHIPPING,Shipping to UAE,,,,46.00,1,
-TOTAL,Complete BOM including shipping,,,,106.76,1,
+PCB,"JLCPCB bare PCB, 5 boards",,,"2 layer 130x80 mm, build time 2 days",9.10,1,https://cart.jlcpcb.com/quote
+SHIP1,"Shipping JLCPCB to UAE, FedEx Express",,,"E-POST does not deliver to the UAE, so FedEx Express is the cheapest option that works (4-6 days). Other options at checkout: UPS 36.69, DHL 49.97",25.31,1,
+SHIP2,Shipping LCSC,,,"LCSC Global Direct Standard Line, 10-18 days. Estimate from the cart, confirm with the UAE address at checkout",9.23,1,
+SHIP3,Shipping Waveshare,,,"Not quoted yet, shown at checkout",0.00,1,
+TOTAL,Complete BOM including shipping (excluding Waveshare shipping),,,Parts are the LCSC cart quantities x unit cost estimates; verify at checkout,112.35,1,
