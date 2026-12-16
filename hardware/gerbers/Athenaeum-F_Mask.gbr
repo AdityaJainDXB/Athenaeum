@@ -1,12 +1,12 @@
 %TF.GenerationSoftware,KiCad,Pcbnew,10.0.5*%
-%TF.CreationDate,2026-09-10T17:15:19+04:00*%
+%TF.CreationDate,2026-12-16T08:14:17+05:30*%
 %TF.ProjectId,Athenaeum,41746865-6e61-4657-956d-2e6b69636164,rev?*%
 %TF.SameCoordinates,Original*%
 %TF.FileFunction,Soldermask,Top*%
 %TF.FilePolarity,Negative*%
 %FSLAX46Y46*%
 G04 Gerber Fmt 4.6, Leading zero omitted, Abs format (unit mm)*
-G04 Created by KiCad (PCBNEW 10.0.5) date 2026-09-10 17:15:19*
+G04 Created by KiCad (PCBNEW 10.0.5) date 2026-12-16 08:14:17*
 %MOMM*%
 %LPD*%
 G01*
@@ -98,8 +98,8 @@ X167750000Y-88250000D03*
 %TD*%
 D18*
 %TO.C,D1*%
-X136782500Y-127620000D03*
-X138357500Y-127620000D03*
+X131787500Y-127202000D03*
+X130212500Y-127202000D03*
 %TD*%
 D17*
 %TO.C,SW6*%
