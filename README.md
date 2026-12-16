@@ -54,7 +54,7 @@ Schematic (net labels, one sheet, [PDF version](docs/Athenaeum-schematic.pdf)):
 
 ![Athenaeum schematic](docs/images/schematic.png)
 
-Cart screenshots for the full BOM: [JLCPCB](docs/carts/jlcpcb-cart.jpg), [LCSC](docs/carts/lcsc-cart.jpg), [Waveshare](docs/carts/waveshare-cart.jpg).
+Cart screenshots for the full BOM: [JLCPCB](docs/carts/jlcpcb-cart.jpg), [LCSC](docs/carts/lcsc-cart.jpg), [LCSC part 2](docs/carts/lcsc-cart-2.jpg), [Waveshare](docs/carts/waveshare-cart.jpg).
 
 # Pin map
 

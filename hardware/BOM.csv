@@ -2,8 +2,8 @@ Designator,Part,Footprint,LCSC Part,Note,Qty,"Variant A: bare PCB, hand soldered
 U1,ESP32-S3-WROOM-1-N8,RF_Module:ESP32-S3-WROOM-1,C2913198,"Wi-Fi/BLE module, 8MB flash",1,hand solder,JLCPCB places
 U2,MCP73831T-2ACI/OT,Package_TO_SOT_SMD:SOT-23-5,C424093,LiPo charge controller,1,hand solder,JLCPCB places
 U3,TLV70233DBVT,Package_TO_SOT_SMD:SOT-23-5,C110287,3.3V LDO,1,hand solder,JLCPCB places
-J1,USB4085-GF-A,Connector_USB:USB_C_Receptacle_GCT_USB4085,C7095263,USB-C receptacle (0 stock at LCSC on 2026-12-16),1,hand solder,JLCPCB places
-J2,Pin header 1x08 2.54mm,Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical,,Header to the e-Paper driver HAT,1,hand solder,hand solder
+J1,USB4085-GF-A,Connector_USB:USB_C_Receptacle_GCT_USB4085,C7095263,"USB-C receptacle (0 stock at LCSC itself, buy the marketplace listing of the same part number)",1,hand solder,JLCPCB places
+J2,Pin header 1x08 2.54mm,Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical,C2905487,Header to the e-Paper driver HAT,1,hand solder,hand solder
 J3,Molex 472192001,Connector_Card:microSD_HC_Molex_47219-2001,C164170,microSD socket,1,hand solder,JLCPCB places
 BT1,S2B-PH-K-S(LF)(SN),Connector_JST:JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal,C173752,JST-PH battery connector,1,hand solder,JLCPCB places
 D1,KT-0603R red,LED_SMD:LED_0603_1608Metric,C2286,Charge status LED,1,hand solder,JLCPCB places
@@ -15,8 +15,8 @@ C2,10uF 0603,Capacitor_SMD:C_0603_1608Metric,C19702,Bulk decoupling,1,hand solde
 R5,2k 0603,Resistor_SMD:R_0603_1608Metric,C22975,Charge current (PROG),1,hand solder,JLCPCB places
 "R6,R12",1k 0603,Resistor_SMD:R_0603_1608Metric,C21190,LED current limit,2,hand solder,JLCPCB places
 Q1,NPN SOT-23 (check pinout is B-C-E before buying),Package_TO_SOT_SMD:SOT-23,,Buzzer driver,1,hand solder,hand solder
-BZ1,"Buzzer 12x9.5 mm, 7.6 mm pitch",Buzzer_Beeper:Buzzer_12x9.5RM7.6,,"Buzzer, bottom side",1,hand solder,hand solder
-SW1-SW7,6 mm tactile switch THT,Button_Switch_THT:SW_PUSH_6mm,,"Boot, reset, up, down, menu, back, select",7,hand solder,hand solder
+BZ1,INGHAi GMD12095YB-3V2400 active buzzer 3V,Buzzer_Beeper:Buzzer_12x9.5RM7.6,C252940,"Buzzer, bottom side",1,hand solder,hand solder
+SW1-SW7,KH-6X6X5H-TJ 6 mm tactile switch THT,Button_Switch_THT:SW_PUSH_6mm,C2837515,"Boot, reset, up, down, menu, back, select",7,hand solder,hand solder
 
 Off-board,Source,Qty,Price USD
 "7.5 in e-Paper HAT, 800x480 (panel + driver HAT), Waveshare SKU 13504",waveshare.com,1,56.99
