@@ -1,23 +1,34 @@
-Designator,Part,Footprint,LCSC Part,Note,Qty,"Variant A: bare PCB, hand soldered",Variant B: JLCPCB assembly
-U1,ESP32-S3-WROOM-1-N8,RF_Module:ESP32-S3-WROOM-1,C2913198,"Wi-Fi/BLE module, 8MB flash",1,hand solder,JLCPCB places
-U2,MCP73831T-2ACI/OT,Package_TO_SOT_SMD:SOT-23-5,C424093,LiPo charge controller,1,hand solder,JLCPCB places
-U3,TLV70233DBVT,Package_TO_SOT_SMD:SOT-23-5,C110287,3.3V LDO,1,hand solder,JLCPCB places
-J1,USB4085-GF-A,Connector_USB:USB_C_Receptacle_GCT_USB4085,C7095263,USB-C receptacle (0 stock at LCSC on 2026-12-16),1,hand solder,JLCPCB places
-J2,Pin header 1x08 2.54mm,Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical,,Header to the e-Paper driver HAT,1,hand solder,hand solder
-J3,Molex 472192001,Connector_Card:microSD_HC_Molex_47219-2001,C164170,microSD socket,1,hand solder,JLCPCB places
-BT1,S2B-PH-K-S(LF)(SN),Connector_JST:JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal,C173752,JST-PH battery connector,1,hand solder,JLCPCB places
-D1,KT-0603R red,LED_SMD:LED_0603_1608Metric,C2286,Charge status LED,1,hand solder,JLCPCB places
-D2,1N4148W,Diode_SMD:D_SOD-123,C81598,Signal diode,1,hand solder,JLCPCB places
-C1,100nF 0603,Capacitor_SMD:C_0603_1608Metric,C14663,Decoupling,1,hand solder,JLCPCB places
-C2,10uF 0603,Capacitor_SMD:C_0603_1608Metric,C19702,Bulk decoupling,1,hand solder,JLCPCB places
-"R1,R2,R7,R8,R9,R10,R11",10k 0603,Resistor_SMD:R_0603_1608Metric,C25804,Pull-ups,7,hand solder,JLCPCB places
-"R3,R4",5.1k 0603,Resistor_SMD:R_0603_1608Metric,C23186,USB-C CC pull-downs,2,hand solder,JLCPCB places
-R5,2k 0603,Resistor_SMD:R_0603_1608Metric,C22975,Charge current (PROG),1,hand solder,JLCPCB places
-"R6,R12",1k 0603,Resistor_SMD:R_0603_1608Metric,C21190,LED current limit,2,hand solder,JLCPCB places
-Q1,NPN SOT-23 (check pinout is B-C-E before buying),Package_TO_SOT_SMD:SOT-23,,Buzzer driver,1,hand solder,hand solder
-BZ1,"Buzzer 12x9.5 mm, 7.6 mm pitch",Buzzer_Beeper:Buzzer_12x9.5RM7.6,,"Buzzer, bottom side",1,hand solder,hand solder
-SW1-SW7,6 mm tactile switch THT,Button_Switch_THT:SW_PUSH_6mm,,"Boot, reset, up, down, menu, back, select",7,hand solder,hand solder
-
-Off-board,Source,Qty,Price USD
-"7.5 in e-Paper HAT, 800x480 (panel + driver HAT), Waveshare SKU 13504",waveshare.com,1,56.99
-Single-cell LiPo with JST-PH 2 pin,any shop,1,about 7
+Designator,Value,Footprint,LCSC Part,Description,Approx Unit Cost (USD),Qty,Link
+U1,ESP32-S3-WROOM-1,RF_Module:ESP32-S3-WROOM-1,C2913198,ESP32-S3 Wi-Fi/BLE module 8MB flash,~2.50,1,https://www.lcsc.com/product-detail/wifi-modules_espressif-esp32-s3-wroom-1-n8_C2913198.html
+U2,MCP73831-2-OT,Package_TO_SOT_SMD:SOT-23-5,C424093,LiPo linear charge management IC (4.2V),~0.15,1,https://www.lcsc.com/product-detail/C424093.html
+U3,TLV70233_SOT23-5,Package_TO_SOT_SMD:SOT-23-5,C110287,3.3V low-IQ LDO regulator,~0.20,1,https://www.lcsc.com/product-detail/C110287.html
+J1,USB_C_Receptacle_USB2.0_14P,Connector_USB:USB_C_Receptacle_GCT_USB4085,C7095263,USB-C receptacle GCT USB4085-GF-A,~1.26,1,https://www.lcsc.com/product-detail/USB-Connectors_Global-Connector-Technology-USB4085-GF-A_C7095263.html
+J2,Conn_01x08,Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical,,8-pin header to e-Paper Driver HAT,~0.10,1,https://www.lcsc.com/search?q=1x8%202.54mm%20male%20pin%20header
+J3,Micro_SD_Card_Det1,Connector_Card:microSD_HC_Molex_47219-2001,,microSD card socket Molex 47219-2001,~0.40,1,https://www.lcsc.com/search?q=Molex%2047219-2001
+BT1,Battery_Cell,Connector_JST:JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal,,JST-PH 2-pin battery connector,~0.10,1,https://www.lcsc.com/search?q=JST%20S2B-PH-K
+D1,LED,LED_SMD:LED_0603_1608Metric,,0603 charging status LED,~0.02,1,https://www.lcsc.com/search?q=0603%20SMD%20LED
+C1,100nF,Capacitor_SMD:C_0603_1608Metric,,100nF 0603 decoupling capacitor,~0.01,1,https://www.lcsc.com/search?q=100nF%200603%20ceramic%20capacitor
+C2,10uF,Capacitor_SMD:C_0603_1608Metric,,10uF 0603 bulk decoupling capacitor,~0.02,1,https://www.lcsc.com/search?q=10uF%200603%20ceramic%20capacitor
+R1,10k,Resistor_SMD:R_0603_1608Metric,,Boot GPIO0 pull-up,~0.01,1,https://www.lcsc.com/search?q=10k%200603%20SMD%20resistor
+R2,10k,Resistor_SMD:R_0603_1608Metric,,Reset EN pull-up,~0.01,1,https://www.lcsc.com/search?q=10k%200603%20SMD%20resistor
+R3,5.1k,Resistor_SMD:R_0603_1608Metric,,USB-C CC1 pull-down,~0.01,1,https://www.lcsc.com/search?q=5.1k%200603%20SMD%20resistor
+R4,5.1k,Resistor_SMD:R_0603_1608Metric,,USB-C CC2 pull-down,~0.01,1,https://www.lcsc.com/search?q=5.1k%200603%20SMD%20resistor
+R5,2k,Resistor_SMD:R_0603_1608Metric,,Charge current set PROG,~0.01,1,https://www.lcsc.com/search?q=2k%200603%20SMD%20resistor
+R6,1k,Resistor_SMD:R_0603_1608Metric,,Status LED current limit,~0.01,1,https://www.lcsc.com/search?q=1k%200603%20SMD%20resistor
+R7,10k,Resistor_SMD:R_0603_1608Metric,,Button pull-up Up,~0.01,1,https://www.lcsc.com/search?q=10k%200603%20SMD%20resistor
+R8,10k,Resistor_SMD:R_0603_1608Metric,,Button pull-up Down,~0.01,1,https://www.lcsc.com/search?q=10k%200603%20SMD%20resistor
+R9,10k,Resistor_SMD:R_0603_1608Metric,,Button pull-up Menu,~0.01,1,https://www.lcsc.com/search?q=10k%200603%20SMD%20resistor
+R10,10k,Resistor_SMD:R_0603_1608Metric,,Button pull-up Back,~0.01,1,https://www.lcsc.com/search?q=10k%200603%20SMD%20resistor
+R11,10k,Resistor_SMD:R_0603_1608Metric,,Button pull-up Select,~0.01,1,https://www.lcsc.com/search?q=10k%200603%20SMD%20resistor
+SW1,SW_Push,Button_Switch_THT:SW_PUSH_6mm,,Boot button,~0.05,1,https://www.lcsc.com/search?q=6x6mm%20through%20hole%20tactile%20switch
+SW2,SW_Push,Button_Switch_THT:SW_PUSH_6mm,,Reset button,~0.05,1,https://www.lcsc.com/search?q=6x6mm%20through%20hole%20tactile%20switch
+SW3,SW_Push,Button_Switch_THT:SW_PUSH_6mm,,Nav button Up,~0.05,1,https://www.lcsc.com/search?q=6x6mm%20through%20hole%20tactile%20switch
+SW4,SW_Push,Button_Switch_THT:SW_PUSH_6mm,,Nav button Down,~0.05,1,https://www.lcsc.com/search?q=6x6mm%20through%20hole%20tactile%20switch
+SW5,SW_Push,Button_Switch_THT:SW_PUSH_6mm,,Nav button Menu,~0.05,1,https://www.lcsc.com/search?q=6x6mm%20through%20hole%20tactile%20switch
+SW6,SW_Push,Button_Switch_THT:SW_PUSH_6mm,,Nav button Back,~0.05,1,https://www.lcsc.com/search?q=6x6mm%20through%20hole%20tactile%20switch
+SW7,SW_Push,Button_Switch_THT:SW_PUSH_6mm,,Nav button Select,~0.05,1,https://www.lcsc.com/search?q=6x6mm%20through%20hole%20tactile%20switch
+OFF1,Waveshare 7.5-inch e-Paper panel (800x480 mono),,,Main display,~40.00,1,https://www.waveshare.com/7.5inch-e-paper.htm
+OFF2,Waveshare Universal e-Paper Driver HAT,,,FPC-to-header display adapter,~10.00,1,https://www.waveshare.com/product/raspberry-pi/displays/e-paper.htm
+OFF3,Single-cell LiPo battery (JST-PH connector),,,Power source capacity TBD,~6.50,1,https://www.lcsc.com/search?q=single%20cell%203.7V%20LiPo%20battery%20JST-PH
+SHIPPING,Shipping to UAE,,,,46.00,1,
+TOTAL,Complete BOM including shipping,,,,106.76,1,
