@@ -7,15 +7,12 @@ J2,Pin header 1x08 2.54mm,Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vert
 J3,Molex 472192001,Connector_Card:microSD_HC_Molex_47219-2001,C164170,microSD socket,1,hand solder,JLCPCB places
 BT1,S2B-PH-K-S(LF)(SN),Connector_JST:JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal,C173752,JST-PH battery connector,1,hand solder,JLCPCB places
 D1,KT-0603R red,LED_SMD:LED_0603_1608Metric,C2286,Charge status LED,1,hand solder,JLCPCB places
-D2,1N4148W,Diode_SMD:D_SOD-123,C81598,Signal diode,1,hand solder,JLCPCB places
 C1,100nF 0603,Capacitor_SMD:C_0603_1608Metric,C14663,Decoupling,1,hand solder,JLCPCB places
 C2,10uF 0603,Capacitor_SMD:C_0603_1608Metric,C19702,Bulk decoupling,1,hand solder,JLCPCB places
 "R1,R2,R7,R8,R9,R10,R11",10k 0603,Resistor_SMD:R_0603_1608Metric,C25804,Pull-ups,7,hand solder,JLCPCB places
 "R3,R4",5.1k 0603,Resistor_SMD:R_0603_1608Metric,C23186,USB-C CC pull-downs,2,hand solder,JLCPCB places
 R5,2k 0603,Resistor_SMD:R_0603_1608Metric,C22975,Charge current (PROG),1,hand solder,JLCPCB places
-"R6,R12",1k 0603,Resistor_SMD:R_0603_1608Metric,C21190,LED current limit,2,hand solder,JLCPCB places
-Q1,NPN SOT-23 (check pinout is B-C-E before buying),Package_TO_SOT_SMD:SOT-23,,Buzzer driver,1,hand solder,hand solder
-BZ1,INGHAi GMD12095YB-3V2400 active buzzer 3V,Buzzer_Beeper:Buzzer_12x9.5RM7.6,C252940,"Buzzer, bottom side",1,hand solder,hand solder
+R6,1k 0603,Resistor_SMD:R_0603_1608Metric,C21190,LED current limit,1,hand solder,JLCPCB places
 SW1-SW7,KH-6X6X5H-TJ 6 mm tactile switch THT,Button_Switch_THT:SW_PUSH_6mm,C2837515,"Boot, reset, up, down, menu, back, select",7,hand solder,hand solder
 
 Off-board,Source,Qty,Price USD

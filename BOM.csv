@@ -20,10 +20,6 @@ R8,10k,Resistor_SMD:R_0603_1608Metric,C25804,Button pull-up Down,~0.01,1,https:/
 R9,10k,Resistor_SMD:R_0603_1608Metric,C25804,Button pull-up Menu,~0.01,1,https://www.lcsc.com/search?q=10k%200603%20SMD%20resistor
 R10,10k,Resistor_SMD:R_0603_1608Metric,C25804,Button pull-up Back,~0.01,1,https://www.lcsc.com/search?q=10k%200603%20SMD%20resistor
 R11,10k,Resistor_SMD:R_0603_1608Metric,C25804,Button pull-up Select,~0.01,1,https://www.lcsc.com/search?q=10k%200603%20SMD%20resistor
-R12,1k,Resistor_SMD:R_0603_1608Metric,C21190,LED current limit (second 1k),0.01,1,https://www.lcsc.com/product-detail/C21190.html
-D2,1N4148W,Diode_SMD:D_SOD-123,C81598,Signal diode,0.01,1,https://www.lcsc.com/product-detail/C81598.html
-BZ1,"Buzzer 12x9.5 mm, active, 3V (INGHAi GMD12095YB-3V2400)",Buzzer_Beeper:Buzzer_12x9.5RM7.6,C252940,"Buzzer on the bottom side, driven by Q1",0.28,1,https://www.lcsc.com/product-detail/C252940.html
-Q1,NPN transistor SOT-23,Package_TO_SOT_SMD:SOT-23,,"Not in the LCSC cart yet. The symbol is pin 1 B, 2 C, 3 E but common S8050 SOT-23 parts are B, E, C, so check the pinout before buying",0.02,1,
 SW1,SW_Push,Button_Switch_THT:SW_PUSH_6mm,C2837515,Boot button,~0.05,1,https://www.lcsc.com/search?q=6x6mm%20through%20hole%20tactile%20switch
 SW2,SW_Push,Button_Switch_THT:SW_PUSH_6mm,C2837515,Reset button,~0.05,1,https://www.lcsc.com/search?q=6x6mm%20through%20hole%20tactile%20switch
 SW3,SW_Push,Button_Switch_THT:SW_PUSH_6mm,C2837515,Nav button Up,~0.05,1,https://www.lcsc.com/search?q=6x6mm%20through%20hole%20tactile%20switch
@@ -36,6 +32,6 @@ OFF2,Waveshare Universal e-Paper Driver HAT,,,Included in OFF1 (the SKU 13504 ki
 OFF3,Single-cell LiPo battery (JST-PH connector),,,Power source capacity TBD,~6.50,1,https://www.lcsc.com/search?q=single%20cell%203.7V%20LiPo%20battery%20JST-PH
 PCB,"JLCPCB bare PCB, 5 boards",,,"2 layer 130x80 mm, build time 2 days",9.10,1,https://cart.jlcpcb.com/quote
 SHIP1,"Shipping JLCPCB to UAE, FedEx Express",,,"E-POST does not deliver to the UAE, so FedEx Express is the cheapest option that works (4-6 days). Other options at checkout: UPS 36.69, DHL 49.97",25.31,1,
-SHIP2,Shipping LCSC,,,"LCSC Global Direct Standard Line, 10-18 days. Cart estimate before the UAE address, confirm at checkout",11.04,1,
+SHIP2,Shipping LCSC,,,"LCSC Global Direct Standard Line, 10-18 days. Cart estimate before the UAE address, confirm at checkout",10.00,1,
 SHIP3,Shipping Waveshare,,,"Not quoted yet, shown at checkout",0.00,1,
-TOTAL,Complete BOM including shipping (excluding Waveshare shipping),,,"Unit cost estimates, verify at checkout",114.48,1,
+TOTAL,Complete BOM including shipping (excluding Waveshare shipping),,,"Unit cost estimates, verify at checkout",113.12,1,
