@@ -42,14 +42,19 @@ Complete schematic & board files are located in /hardware.
 
 # Images
 
-<img width="864" height="558" alt="Screenshot 2026-11-08 at 2 06 09 PM" src="https://github.com/user-attachments/assets/e818c03b-0771-42f8-a905-a332fea63e25" />
+Fully assembled, with the 7.5 in e-paper panel mounted on top of the board:
 
+![Athenaeum fully assembled](docs/images/final-render.png)
 
-<img width="914" height="618" alt="Screenshot 2026-11-08 at 2 06 34 PM" src="https://github.com/user-attachments/assets/96d171e0-cb20-489b-992e-976163dd342a" />
+The board with the panel, driver HAT, ribbon cable and battery laid out next to it:
 
+![Athenaeum parts laid out](docs/images/assembled-render.png)
 
-<img width="752" height="431" alt="Screenshot 2026-11-08 at 2 06 21 PM" src="https://github.com/user-attachments/assets/65364730-8750-43a0-a882-d03a6545505e" />
+Schematic (net labels, one sheet, [PDF version](docs/Athenaeum-schematic.pdf)):
 
+![Athenaeum schematic](docs/images/schematic.png)
+
+Cart screenshots for the full BOM: [JLCPCB](docs/carts/jlcpcb-cart.jpg), [LCSC](docs/carts/lcsc-cart.jpg), [Waveshare](docs/carts/waveshare-cart.jpg).
 
 # Pin map
 
