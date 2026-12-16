@@ -30,8 +30,9 @@ SW7,SW_Push,Button_Switch_THT:SW_PUSH_6mm,C2837515,Nav button Select,~0.05,1,htt
 OFF1,"Waveshare 7.5-inch e-Paper HAT, 800x480 (panel plus driver HAT, SKU 13504)",,,Main display and driver board,56.99,1,https://www.waveshare.com/7.5inch-e-paper-hat.htm
 OFF2,Waveshare Universal e-Paper Driver HAT,,,Included in OFF1 (the SKU 13504 kit ships with the driver HAT),0.00,1,https://www.waveshare.com/product/raspberry-pi/displays/e-paper.htm
 OFF3,Single-cell LiPo battery (JST-PH connector),,,Power source capacity TBD,~6.50,1,https://www.lcsc.com/search?q=single%20cell%203.7V%20LiPo%20battery%20JST-PH
+LCSCX,"LCSC minimum order quantities, $3 handling fee and the USB-C marketplace price",,,Real LCSC cart is $13.18 for parts plus $3 handling plus 0.43 for the USB-C marketplace listing. This row is the difference to the one-per-board costs above,11.39,1,
 PCB,"JLCPCB bare PCB, 5 boards",,,"2 layer 130x80 mm, build time 2 days",9.10,1,https://cart.jlcpcb.com/quote
 SHIP1,"Shipping JLCPCB to UAE, FedEx Express",,,"E-POST does not deliver to the UAE, so FedEx Express is the cheapest option that works (4-6 days). Other options at checkout: UPS 36.69, DHL 49.97",25.31,1,
 SHIP2,Shipping LCSC,,,"LCSC Global Direct Standard Line, 10-18 days. Cart estimate before the UAE address, confirm at checkout",10.00,1,
-SHIP3,Shipping Waveshare,,,"Not quoted yet, shown at checkout",0.00,1,
-TOTAL,Complete BOM including shipping (excluding Waveshare shipping),,,"Unit cost estimates, verify at checkout",113.12,1,
+SHIP3,Shipping Waveshare,,,"Waveshare shipping to UAE, not shown until checkout. Estimate, expected range 20 to 30",25.00,1,
+TOTAL,"Everything you pay for one build, including all shipping",,,"Waveshare shipping is an estimate, other figures come from the carts on 2026-12-16",149.51,1,
